@@ -1,1 +1,4 @@
 CLAUDE.md
+
+# Personal PDF copies of the docs (the Markdown files in docs/ stay tracked)
+docs/*.pdf
